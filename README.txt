@@ -28,3 +28,8 @@ This project involves the design and implementation of an **embedded system** fo
 3. Connect the hardware according to the provided schematic.
 4. Upload the code to the ATmega328P microcontroller.
 5. Use the button to start/manage cycles and monitor battery level in real time.
+
+## Author
+Eya hjaij
+- GitHub: [https://github.com/SCUFF02](https://github.com/SCUFF02)  
+- Email: hjeya06@gmail.com
